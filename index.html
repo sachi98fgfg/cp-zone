@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101014">
+<title>CP ZONE | خرید و فروش سی‌پی</title>
+<style>
+:root{--bg:#0d0d12;--card:#17171f;--gold:#f5c451;--gold2:#ffe29a;--muted:#a6a6b3;--line:#2b2b36;--green:#39d98a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#282013 0,transparent 30%),var(--bg);color:#f7f7fa;font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#101014eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:14px 0}.logo{font-weight:900;font-size:22px;color:var(--gold);letter-spacing:1px}.logo span{color:white}
+.links{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;color:#ddd}.links a:hover{color:var(--gold)}
+.hero{padding:70px 0 55px;text-align:center}.tag{display:inline-block;border:1px solid #6c5525;color:var(--gold2);background:#241d10;padding:5px 14px;border-radius:30px;font-size:12px}
+h1{font-size:clamp(30px,6vw,54px);line-height:1.35;margin:18px 0 10px}.gold{color:var(--gold)}.hero p{color:var(--muted);max-width:620px;margin:0 auto 25px}
+.btn{display:inline-block;border:0;border-radius:12px;padding:12px 20px;font:inherit;font-weight:bold;cursor:pointer;background:linear-gradient(135deg,var(--gold2),#d99b25);color:#19140a;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.outline{background:transparent;color:var(--gold);border:1px solid #8a6b2b}
+section{padding:38px 0}.section-title{text-align:center;margin-bottom:24px}.section-title h2{font-size:27px;margin:0 0 5px}.section-title p{color:var(--muted);margin:0;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.card{background:linear-gradient(145deg,#1c1c25,#14141b);border:1px solid var(--line);border-radius:18px;padding:20px;position:relative;overflow:hidden}.card:before{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.cp{font-size:30px;font-weight:900;color:var(--gold);margin:8px 0}.unit{font-size:12px;color:var(--muted)}.price{font-size:20px;font-weight:bold;margin:10px 0 15px}.small{font-size:12px;color:var(--muted)}
+.badge{font-size:10px;background:#3a2c12;color:var(--gold2);padding:4px 8px;border-radius:20px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}.feature{display:flex;gap:12px;align-items:flex-start}.icon{width:42px;height:42px;display:grid;place-items:center;background:#2b2416;border-radius:12px;font-size:21px;flex-shrink:0}
+form{display:grid;gap:12px}label{font-size:13px;color:#ddd}input,select,textarea{width:100%;padding:12px 13px;border-radius:10px;border:1px solid var(--line);background:#101017;color:white;font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+.notice{background:#211b10;border:1px solid #5b4720;color:#e8d39e;border-radius:12px;padding:12px;font-size:12px;margin-top:12px}
+footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:var(--muted);font-size:12px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){nav{align-items:flex-start;flex-direction:column}.links{gap:13px}.hero{padding:48px 0 35px}.grid,.split{grid-template-columns:1fr}.card{padding:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#">CP <span>ZONE</span></a>
+<div class="links"><a href="#buy">خرید CP</a><a href="#sell">فروش CP</a><a href="#prices">قیمت‌ها</a><a href="#support">پشتیبانی</a></div>
+</nav></div></header>
+
+<main>
+<div class="wrap">
+<section class="hero">
+<span class="tag">CALL OF DUTY MOBILE • CP STORE</span>
+<h1>مرکز خرید و فروش <span class="gold">سی‌پی</span></h1>
+<p>قیمت‌های شفاف، ثبت سفارش راحت و پشتیبانی پاسخ‌گو؛ سفارش خودت رو در چند قدم ثبت کن.</p>
+<a class="btn" href="#buy">مشاهده بسته‌ها</a>
+<a class="btn outline" href="#sell">فروش CP</a>
+</section>
+
+<section id="buy">
+<div class="section-title"><h2>🛒 خرید سی‌پی</h2><p>هر ۸۰ سی‌پی ۲۵۰٬۰۰۰ تومان — رویداد سی‌پی دوبله هم فعاله!</p></div>
+<div class="grid" id="packages"></div>
+</section>
+
+<section id="sell">
+<div class="section-title"><h2>💸 فروش سی‌پی به ما</h2><p>اطلاعاتت رو وارد کن تا برای بررسی و اعلام قیمت باهات هماهنگ کنیم.</p></div>
+<div class="split">
+<div class="card">
+<div class="feature"><div class="icon">🔄</div><div><b>فروش سریع و راحت</b><div class="small">مقدار CP و راه ارتباطی رو ثبت کن. قیمت نهایی بعد از بررسی اعلام می‌شه.</div></div></div>
+<div class="notice">قیمت‌های این صفحه نمونه هستند. قبل از هر معامله، مبلغ نهایی و شرایط تحویل را با پشتیبانی هماهنگ کن.</div>
+</div>
+<div class="card">
+<form id="sellForm">
+<div><label for="seller">نام یا آیدی تلگرام</label><input id="seller" required placeholder="@username"></div>
+<div><label for="amount">مقدار CP برای فروش</label><input id="amount" type="number" min="1" required placeholder="مثلاً 800"></div>
+<div><label for="contact">راه ارتباطی (اختیاری)</label><input id="contact" placeholder="آیدی تلگرام یا شماره تماس"></div>
+<button class="btn" type="submit">ارسال درخواست فروش</button>
+</form>
+</div>
+</div>
+</section>
+
+<section id="prices">
+<div class="section-title"><h2>🎉 رویداد سی‌پی دوبله</h2><p>در زمان رویداد، مقدار دریافتی دو برابر می‌شود و قیمت بر اساس بسته اصلی محاسبه شده است.</p></div>
+
+</section>
+
+<section id="support">
+<div class="section-title"><h2>🎧 پشتیبانی</h2><p>برای پیگیری سفارش یا اطلاع از قیمت دقیق، با پشتیبانی در ارتباط باش.</p></div>
+<div class="card" style="text-align:center">
+<p>سوالی داری؟ از طریق تلگرام پیام بده.</p>
+<a class="btn" id="supportBtn" href="#" target="_blank" rel="noopener">ارتباط با پشتیبانی تلگرام</a>
+<div class="small" style="margin-top:10px">آیدی پشتیبانی را در تنظیمات فایل وارد کن.</div>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">© CP ZONE — طراحی شده برای خرید و فروش CP کالاف دیوتی موبایل</div></footer>
+
+<script>
+// تنظیمات قابل تغییر:
+const SUPPORT_USERNAME = "Sachi_OnToP"; // بدون @
+const PACKAGES = [
+  {cp:80, price:"۲۵۰٬۰۰۰", label:"شروعی"},
+  {cp:240, price:"۷۵۰٬۰۰۰", label:"اقتصادی"},
+  {cp:420, price:"۱٬۳۱۲٬۵۰۰", label:"محبوب"},
+  {cp:880, price:"۲٬۷۵۰٬۰۰۰", label:"پیشنهادی"},
+  {cp:2400, price:"۷٬۵۰۰٬۰۰۰", label:"ویژه"}
+];
+const packagesEl = document.getElementById("packages");
+PACKAGES.forEach((p,i)=>{
+  const card=document.createElement("article");
+  card.className="card";
+  const doubleCp = p.cp * 2;
+  card.innerHTML=`<span class="badge">${p.label}</span><div class="cp">${p.cp.toLocaleString("fa-IR")} CP</div><div class="unit">در رویداد دوبله: <b style="color:var(--green)">${doubleCp.toLocaleString("fa-IR")} CP</b></div><div class="price">${p.price} تومان</div><button class="btn" style="width:100%" onclick="buyPackage(${i})">ثبت سفارش</button>`;
+  packagesEl.appendChild(card);
+});
+function telegramLink(message){
+  const username=SUPPORT_USERNAME.trim().replace(/^@/,"");
+  if(!username || username==="YourTelegramID"){
+    alert("برای فعال شدن سفارش، مقدار SUPPORT_USERNAME را در کد فایل با آیدی تلگرام پشتیبانی جایگزین کن.");
+    return null;
+  }
+  return `https://t.me/${username}?text=${encodeURIComponent(message)}`;
+}
+function buyPackage(i){
+  const p=PACKAGES[i];
+  const url=telegramLink(`سلام، برای خرید بسته ${p.cp} CP (در رویداد دوبله ${p.cp * 2} CP) با قیمت ${p.price} تومان سفارش دارم.`);
+  if(url) window.open(url,"_blank");
+}
+document.getElementById("sellForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const name=document.getElementById("seller").value;
+  const amount=document.getElementById("amount").value;
+  const contact=document.getElementById("contact").value;
+  const url=telegramLink(`سلام، درخواست فروش ${amount} CP دارم.\nنام/آیدی: ${name}\nراه ارتباطی: ${contact || "از طریق همین تلگرام"}`);
+  if(url) window.open(url,"_blank");
+});
+document.getElementById("supportBtn").addEventListener("click",e=>{
+  e.preventDefault();
+  const url=telegramLink("سلام، برای پشتیبانی پیام می‌دم.");
+  if(url) window.open(url,"_blank");
+});
+</script>
+</body>
+</html>
